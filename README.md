@@ -1,5 +1,5 @@
 # Ex02 Django ORM Web Application
-# Date:08-12-26
+# Date:26-9-26
 ## REGNO:26005747
 # AIM
 To develop a Django application to store and retrieve data from a bank loan database using Object Relational Mapping(ORM).
